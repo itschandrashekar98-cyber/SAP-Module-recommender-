@@ -1,0 +1,88 @@
+[
+  {
+    "question": "How are retrospective discounts calculated and settled for customers with high sales volume?",
+    "expected_component": "SAP SD"
+  },
+  {
+    "question": "What configuration objects control how rebates are accrued during billing?",
+    "expected_component": "SAP SD"
+  },
+  {
+    "question": "Why might rebate settlement fail even though billing documents are posted correctly?",
+    "expected_component": "SAP SD"
+  },
+
+  {
+    "question": "Why can actual activity costs differ from planned costs in internal order settlements?",
+    "expected_component": "SAP CO"
+  },
+  {
+    "question": "How does the system determine which cost components are split during settlement?",
+    "expected_component": "SAP CO"
+  },
+  {
+    "question": "What causes differences between legal and group valuation in cost component reporting?",
+    "expected_component": "SAP CO"
+  },
+
+  {
+    "question": "How does the system decide when to generate purchase requisitions automatically?",
+    "expected_component": "SAP MM"
+  },
+  {
+    "question": "Why might invoice verification fail even if goods receipt is posted?",
+    "expected_component": "SAP MM"
+  },
+  {
+    "question": "What master data settings influence material valuation during goods movements?",
+    "expected_component": "SAP MM"
+  },
+
+  {
+    "question": "How does capacity planning impact production order scheduling?",
+    "expected_component": "SAP PP"
+  },
+  {
+    "question": "Why can confirmed production quantities differ from planned quantities?",
+    "expected_component": "SAP PP"
+  },
+
+  {
+    "question": "How does settlement differ between sales processes and controlling processes?",
+    "expected_component": "SAP CO"
+  },
+  {
+    "question": "What happens financially when a rebate agreement is reversed after settlement?",
+    "expected_component": "SAP SD"
+  },
+  {
+    "question": "Why can cost estimates change even when the bill of materials remains the same?",
+    "expected_component": "SAP CO"
+  },
+
+  {
+    "question": "How do valuation classes influence accounting entries during goods receipt?",
+    "expected_component": "SAP MM"
+  },
+  {
+    "question": "What configuration determines whether price differences are posted to variance accounts?",
+    "expected_component": "SAP CO"
+  },
+  {
+    "question": "Why might accrual postings appear even when no invoice has been received?",
+    "expected_component": "SAP CO"
+  },
+
+  {
+    "question": "How are pricing conditions evaluated differently during billing versus settlement?",
+    "expected_component": "SAP SD"
+  },
+  {
+    "question": "What factors influence whether costs are settled to profitability analysis or cost centers?",
+    "expected_component": "SAP CO"
+  },
+  {
+    "question": "Why does material valuation behave differently for standard price versus moving average price?",
+    "expected_component": "SAP MM"
+  }
+]
